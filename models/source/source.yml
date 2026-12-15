@@ -1,0 +1,22 @@
+
+version: 2
+
+sources:
+  - name: retail_raw
+    description: "Raw retail data loaded from aws into Snowflake."
+
+    database: RETAIL_TA
+    schema: RAW
+
+    tables:
+      - name: RAW_CUSTOMERS
+        description: "Raw customer master data."
+
+      - name: RAW_PRODUCTS
+        description: "Raw product master data."
+
+      - name: RAW_ORDERS
+        description: "Raw order transactions."
+
+      - name: RAW_ORDER_ITEMS
+        description: "Raw order item transactions."

@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+Scripts/
+
+# dbt files
+target/
+dbt_packages/
+logs/
+
+# Environment variables
+.env
+.env.*
+
+# Large executable file
+Scripts/dbt-core-experimental-parser.exe
